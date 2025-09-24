@@ -1,0 +1,21 @@
+cabal-version:      3.14
+name:               curl-reexport
+version:            0.1.0.0
+license:            NONE
+author:             Julian Ospald
+maintainer:         hasufell@posteo.de
+build-type:         Simple
+extra-doc-files:    CHANGELOG.md
+
+library
+    build-depends:    base,
+                      curl
+
+    reexported-modules: curl:Network.Curl
+                      , curl:Network.Curl.Code
+                      , curl:Network.Curl.Info
+                      , curl:Network.Curl.Opts
+                      , curl:Network.Curl.Post
+                      , curl:Network.Curl.Types
+                      , curl:Network.Curl.Easy
+                      , curl:Network.Curl.Debug

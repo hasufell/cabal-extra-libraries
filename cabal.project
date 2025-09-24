@@ -1,2 +1,3 @@
 packages: ./cabal-extra-libraries.cabal
-          ./3rdparty/curl-1.3.8/curl.cabal
+          ./3rdparty/curl/curl.cabal
+          ./3rdparty/curl-reexport/curl-reexport.cabal

@@ -13,6 +13,6 @@ executable cabal-extra-libraries
     import:           warnings
     main-is:          Main.hs
     build-depends:    base
-                    , curl
+                    , curl-reexport
     hs-source-dirs:   app
     default-language: Haskell2010
